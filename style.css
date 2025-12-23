@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: hsl(240, 77%, 44%);
+  color: white;
+}
+
+#quiz-box {
+  background: hsl(275, 95%, 23%);
+  padding: 20px;
+  width: 340px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+#timer {
+  color: #ffcc00;
+}
+
+.option {
+  background: hsl(142, 57%, 52%);
+  padding: 10px;
+  margin: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.option.correct {
+  background: green;
+}
+
+.option.wrong {
+  background: red;
+}
+
+input {
+  padding: 8px;
+  width: 80%;
+}
+
+button {
+  padding: 8px 15px;
+  margin: 10px;
+  cursor: pointer;
+}

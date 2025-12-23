@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Quiz Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Quiz Game</h1>
+
+<div id="quiz-box">
+  <h3 id="timer">Time Left: 15s</h3>
+  <h3 id="question"></h3>
+
+  <div id="options"></div>
+
+  <input type="text" id="fillBlank" placeholder="Type your answer" hidden>
+
+  <br>
+  <button onclick="submitAnswer()">Submit</button>
+  <button onclick="nextQuestion()">Next</button>
+</div>
+
+<h2 id="result"></h2>
+
+<div id="certificate" style="display:none;">
+  <input type="text" id="username" placeholder="Enter your name">
+  <br><br>
+  <button onclick="downloadCertificate()">Download Certificate</button>
+</div>
+
+<!-- jsPDF library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
